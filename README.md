@@ -14,6 +14,9 @@ assets/style.css           shared style (light and dark)
 <app>/delete-account/      how to delete an account and its data (Google Play asks for this URL)
 ```
 
+`keho/ne/` has the same pages in Nepali, for players who use the app in Nepali. The English text counts
+where they differ, so change both pages in the same commit, with the same date.
+
 The apps link to these URLs, so keep each path stable. To add an app, copy `cognikids/`,
 rewrite it for that app, and add it to `index.html`.
 
