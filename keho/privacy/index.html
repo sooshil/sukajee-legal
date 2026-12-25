@@ -14,15 +14,15 @@
 <p class="updated">Last updated: December 25, 2026</p>
 
 <div class="card">
-<strong>The short version.</strong> Ke Ho has no account and no sign-in. Your own decks, team
-names and settings stay on your phone. The app goes online only to download new decks and
-settings, to report crashes, to count how rounds are played (such as which built-in decks
-are popular), never what you type, and to check Ke Ho Plus purchases and free trials and download
-premium decks from our server. There are no ads, and we never sell or share your information.
+<strong>The short version.</strong> Ke Ho has no account and no sign-in. Your own decks and team
+names stay on your phone, and what you type is never sent to us. The app goes online to download
+decks and settings, to report crashes, to learn how the game is used, and to check Ke Ho Plus
+purchases and free trials. There are no ads. We never sell your information, and only Google,
+which runs these services for us, handles it.
 </div>
 
-<p>This policy explains what the Ke Ho Android app ("Ke Ho", "the app") made by Sukajee ("we",
-"us") stores, what it sends, why, and the choices you have.</p>
+<p>This policy explains what the Ke Ho Android app ("Ke Ho", "the app") made by SukajeeTech
+("Sukajee", "we", "us") stores, what it sends, why, and the choices you have.</p>
 
 <h2>1. What stays on your phone</h2>
 <p>Everything you create or choose in Ke Ho is stored on your device. What you type is never sent to us; which options you use is counted by Analytics (section 2):</p>
@@ -37,29 +37,37 @@ phone down (correct) or up (pass). Tilt readings are used on the spot and never 
 The app does not use the camera, microphone, location, contacts or photos.</p>
 
 <h2>2. What the app sends, and why</h2>
-<p>We use Google Firebase services, which process the data below on our behalf on servers
-operated by Google.</p>
+<p>We use Google Firebase and Google Cloud, which process the data below for us. Our server is in
+the United States, and Google may process data in other countries too. For data from the European
+Economic Area, the UK and Switzerland, Google follows the EU-U.S. and Swiss-U.S. Data Privacy Frameworks and the
+UK Extension (<a href="https://firebase.google.com/support/privacy">privacy in Firebase</a>).</p>
 <div class="table-wrap">
 <table>
 <tr><th>What</th><th>Why</th></tr>
-<tr><td><strong>Deck downloads</strong> (Firebase Hosting): a normal web request for the list of decks and any newer deck files. Like any website, the server sees your IP address and the request.</td><td>So new and updated decks reach you without an app update. Without a connection, the app plays fully from the decks already on your phone.</td></tr>
-<tr><td><strong>App settings</strong> (Firebase Remote Config): a request that carries a Firebase installation ID, the app version and your device's language and country.</td><td>To adjust things such as tilt thresholds and feature switches without an app update.</td></tr>
-<tr><td><strong>Crash reports</strong> (Firebase Crashlytics): when the app crashes or hits an error, a report with the technical details of the error, the app version, the device model, the Android version and a Firebase installation ID.</td><td>To find and fix bugs.</td></tr>
-<tr><td><strong>Usage information</strong> (Google Analytics for Firebase): the screens you open; when a round starts, ends or is left early, with the built-in decks played, how many decks were mixed, the round length or number of words, whether it was a team game, whether you answered by tilting or with buttons, the number of correct and passed words and the time played; team games finished, with the number of teams and rounds; your languages, tilt sensitivity and the look you use (such as the color scheme, play frame, background, scene and sound pack), and when you change a setting; sound packs you listen to; that you made a custom deck (nothing about it); whether you have Ke Ho Plus or a free trial; and, for Ke Ho Plus, when its screen opens and from which locked item, and whether a trial, purchase or restore worked or why not; for a Google Play purchase, Google Analytics also records its standard purchase event, with the product, price and currency (never your payment details); plus Firebase's standard app events (such as first open and app updates), device model, Android version, app version, language and approximate country, linked to an app-instance ID. On Android, Google Analytics may also read the device's advertising ID. We do not use it for advertising.</td><td>To learn which decks, looks, sounds and settings players enjoy, so we know what to improve and what to add.</td></tr>
-<tr><td><strong>Ke Ho Plus purchases</strong> (our server, on Google Cloud Functions with a Firestore database in the United States): when you buy Ke Ho Plus or restore it, the Google Play purchase token and a scrambled form of the ID Android gives this app on your phone; the first time, also a Google Play Integrity result, which tells us whether the app and phone are genuine. It is used only to count how many buyers' phones pass, never to refuse a buyer. The server checks the purchase with Google Play and stores the token and the phone IDs only in scrambled form, with the purchase's status and dates. Payment itself happens in Google Play; we never see your card, name or email.</td><td>To unlock Ke Ho Plus, also after a reinstall or on a new phone; to send the premium decks; to turn Plus off after a refund; and to stop one purchase being used on more than 3 phones.</td></tr>
-<tr><td><strong>Free trial</strong> (our server and Google Play Integrity): when you start the free trial, a scrambled form of the same phone ID and a Google Play Integrity result, which tells us whether the app and phone are genuine. The server stores the scrambled phone ID with the trial's start and end dates and a scrambled one-time pass for this phone, and checks the trial when the app asks for premium decks.</td><td>To give each phone one free trial and to stop it being started again and again. Google processes the Play Integrity check under its own privacy policy.</td></tr>
-<tr><td><strong>Network address</strong> (our server): like any web server, it sees the IP address and the app's user agent with each request. Google Cloud keeps them in its standard request logs, and our server writes no IDs to its logs.</td><td>To limit how many requests one address can make, so the server can't be flooded (the count is kept in memory only), and to find faults.</td></tr>
+<tr><td><strong>Deck downloads</strong> (Firebase Hosting): a normal web request. Like any website, the server sees your IP address.</td><td>So new and updated decks reach you without an app update.</td></tr>
+<tr><td><strong>App settings</strong> (Firebase Remote Config): a Firebase installation ID, the app version and your device's language and country.</td><td>To adjust the app and switch features on or off without an app update.</td></tr>
+<tr><td><strong>Crash reports</strong> (Firebase Crashlytics): the technical details of the error, the app version, the device model, the Android version and a Firebase installation ID.</td><td>To find and fix bugs.</td></tr>
+<tr><td><strong>Usage information</strong> (Google Analytics for Firebase): the screens you open; how rounds and team games are played, such as the built-in decks, the length and the score; your settings and looks; that you made a deck of your own, but nothing about it; and steps around Ke Ho Plus, such as opening its screen, starting a trial or buying, with the product and price. It also includes standard app events, the device model, Android version, app version, language and approximate country, linked to an app-instance ID. Google Analytics may also read the device's advertising ID. We do not use it for advertising.</td><td>To learn which decks, looks, sounds and settings players enjoy, so we know what to improve and what to add.</td></tr>
+<tr><td><strong>Ke Ho Plus purchases</strong> (our server and Google Play): the purchase token, a hashed form of the ID Android gives this app on your phone (a code that can't be turned back into the ID), and a Google Play Integrity result, which tells us whether the app and phone are genuine. Our server stores the token and the phone ID only in hashed form, with the purchase's status and dates. Payment itself happens in Google Play; we never see your card, name or email.</td><td>To unlock Ke Ho Plus, also after a reinstall or on a new phone; to send the premium decks; to turn Plus off after a refund; and to spot and prevent misuse, such as one purchase used on more than 3 phones.</td></tr>
+<tr><td><strong>Free trial</strong> (our server and Google Play): the same hashed phone ID and a Google Play Integrity result. Our server stores the hashed ID and a hashed access code, with the trial's start and end dates.</td><td>To give each phone one free trial and to prevent misuse. Google processes the Play Integrity check under its own privacy policy.</td></tr>
+<tr><td><strong>Network address</strong> (our server): like any web server, it sees your IP address and basic technical details with each request.</td><td>To protect the server from misuse and to find faults.</td></tr>
 </table>
 </div>
 <p>None of this includes your own deck names or words, your team names, or anything else you
-type. We do not combine it with information from other sources, and we cannot identify you from it.
-Our server keeps no name, email, account or advertising ID.</p>
+type. We do not combine it with information from other sources, and we do not use it to find out
+who you are. Our server keeps no name, email, account or advertising ID.</p>
+<p>Some laws, such as the GDPR in the EU and UK, ask for a legal reason to use data. Ours are:</p>
+<ul>
+  <li><strong>Your consent</strong>: crash reports and usage information, in the countries listed in section 7.</li>
+  <li><strong>Our agreement with you</strong>: Ke Ho Plus purchases and free trials. Without this data we can't unlock Ke Ho Plus.</li>
+  <li><strong>Our legitimate interests</strong>: deck downloads, app settings, the network address and preventing misuse, so the app works and stays safe.</li>
+</ul>
 
 <h2>3. What we do not do</h2>
 <ul>
   <li>No accounts, sign-in or email address.</li>
   <li>No advertising, for now. If we add ads in a later version, we will update this policy before that version is released.</li>
-  <li>No selling or sharing of personal information, and no use of it for any purpose other than those above.</li>
+  <li>No selling of personal information, no sharing of it with anyone but Google, which runs these services for us, and no use of it for any purpose other than those above.</li>
   <li>No chat or social features.</li>
 </ul>
 
@@ -79,34 +87,31 @@ not sent to us.</p>
 <ul>
   <li>Data on your phone stays until you delete it in the app or uninstall the app.</li>
   <li>Crash reports are kept by Crashlytics for 90 days.</li>
-  <li>Usage counts are kept by Google Analytics for up to 14 months.</li>
+  <li>Usage information is kept by Google Analytics for up to 14 months.</li>
   <li>Deck download requests are kept in Firebase Hosting's logs for a short time only.</li>
   <li>A free trial record is deleted 2 years after the trial started.</li>
   <li>A purchase record is kept while the purchase is valid, and deleted 1 year after a refund.</li>
   <li>Our server's request logs, with network addresses, are kept by Google Cloud for 30 days.</li>
-  <li>A daily count of Play Integrity checks, with nothing about you in it, is deleted after 30 days.</li>
-  <li>When Ke Ho Plus or the trial ends, the premium decks are removed from your phone.</li>
 </ul>
 
 <h2>7. Your choices and rights</h2>
 <ul>
-  <li><strong>Help improve Ke Ho</strong>: in the EU, the UK, Switzerland, Norway, Iceland and Liechtenstein, we collect crash reports and usage information only if you turn this on. You can change it any time in Settings → About Ke Ho.</li>
+  <li><strong>Help improve Ke Ho</strong>: the app sends crash reports and usage information only after you accept the terms of use. In the EU, the UK, Switzerland, Norway, Iceland and Liechtenstein, it does so only if you also turn this on. There you can change it any time in Settings → About Ke Ho, and turning it off stops both from then on.</li>
   <li><strong>Delete your data</strong> on the phone: delete your decks in My Decks, or uninstall the app.</li>
   <li><strong>Limit the advertising ID</strong>: on Android, delete or reset it in Settings → Privacy → Ads.</li>
   <li><strong>Play offline</strong>: everything in the game works without a connection.</li>
 </ul>
 <p>Depending on where you live (for example under the GDPR in the EU and UK, or state laws in the
-U.S.), you may have further rights, such as to ask what data relates to you, to have it deleted,
-or to complain to a data protection authority. Because we hold no account or name for you, include
-any details that help us find your data, and email us; we reply within 30 days. Our server keeps
-only scrambled IDs, with no name, email or account, so we can't tell which trial or purchase
-record is yours; those records are deleted by themselves after the times in section 6.</p>
+U.S.), you may have further rights: to see, correct or delete your data, to get a copy of it, to object to its use or
+limit it, to take back your consent at any time, and to complain to a data protection authority. To use them,
+email us; we reply within 30 days. We hold no name or account for you, so include any details that
+help us find your data. Trial and purchase records hold only hashed IDs, so we usually can't tell which
+one is yours; they are deleted after the times in section 6.</p>
 
 <h2>8. Security</h2>
 <p>Data travels to Firebase and our server over encrypted connections. Phone IDs and purchase
-tokens are scrambled on our server with a secret key before they are stored, and the database can
-be read only by our server. Decks downloaded to your phone are checked
-against a checksum before they are used. We keep what is sent to the minimum the features above need.</p>
+tokens are stored only in hashed form, access to the database is restricted, and downloaded decks
+are checked before they are used. We send only what the features above need.</p>
 
 <h2>9. Changes to this policy</h2>
 <p>If we change this policy, we will update the date above and, for important changes, mention it
@@ -114,7 +119,9 @@ in the app's release notes before the change applies. If we add accounts or ads,
 describe them before they reach the app.</p>
 
 <h2>10. Contact</h2>
-<p>Sukajee — <a href="mailto:info@sukajee.com">info@sukajee.com</a></p>
+<p>SukajeeTech is responsible for the data described here (the "data controller"). Email us at
+<a href="mailto:info@sukajee.com">info@sukajee.com</a>. Our legal name, address and phone number are in the developer
+details on <a href="https://play.google.com/store/apps/details?id=com.sukajee.keho">Ke Ho's Google Play page</a>.</p>
 
 <footer>See also: <a href="../terms/">Terms of use</a></footer>
 </main>
